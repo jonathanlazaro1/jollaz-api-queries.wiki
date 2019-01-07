@@ -9,7 +9,7 @@ Using More than one filter will require one FilterOperator to each new FilterIte
 
 Note that Filters are ignored if Expressions if one or more Expressions are present.
 
-### Expressions
+### [Expressions](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/FilterExpression)
 An array of Expression objects. Each Expression has its own array of FilterItems and FilterOperators. You can think about the expression as a parenthesis surrounding FilterItems in order to grouping them. The FilterOperators in Expression help to bind the FilterItems together.
 
 ### [Operators](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/FilterOperator)
