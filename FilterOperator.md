@@ -1,10 +1,10 @@
 Operators are used to merge filters and/or expressions. They are basically logical operators.
 
-## AND
+## And
 Logical operator "AND".
 
-## OR
+## Or
 Logical operator "OR".
 
-### XOR
+### Xor
 Logical operator "XOR" (OR exclusive).
