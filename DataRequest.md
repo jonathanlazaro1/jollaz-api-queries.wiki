@@ -8,8 +8,8 @@ An array of FilterItem objects. They define by which fields the data consumer wa
 ### Expressions
 An array of Expression objects. Each Expression has its own array of FilterItems and FilterOperators. You can think about the expression as a parenthesis surrounding FilterItems in order to grouping them. The FilterOperators in Expression help to bind the FilterItems together.
 
-### FilterOperators
-FilterOperators are the same as logical operators. There are three of them: *AND*, *OR* and *XOR*. They will be needed to:
+### [Operators](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/FilterOperator)
+Operators are used to:
 * Binding Expressions, if there are more than one of them, or
 * Binding Filters, if there are more than one of them.
 
