@@ -1,0 +1,28 @@
+# FilterItem
+This class represents the filter item to be applied in a query. Each FilterItem "says" that you want to filter some property in a class checking if any property values match with a criterion using some criteria.
+
+Here's the properties it has:
+
+## Name
+The property name where the filter will be applied.
+* You can access nested properties by using dot (.) (e.g. Address.StreetName).
+* You cannot access nested properties in collections (e.g. Addresses.StreetName).
+
+## Parameter
+Filtering parameter. This is what you check your property's values against. Must be from a primitive data type that can be safely casted to the property type.
+
+## MatchCase
+Defines if the filter must consider or not the difference between upper and lowercase letters. Works only with string properties checks, being ignored to other data types. 
+
+When not supplied, default value is false.
+
+## Not
+Defines if the filter will be inverted, or if the result will be the opposite of what was supplied to the filter.
+
+_e.g. A filter Name Equals "John", with the Not property = true, will check for any Name values that are NOT equal to John._
+
+When not supplied, default value is false.
+
+## Criterion
+
+Filter criterion by which parameter will be checked against the value of the property.
