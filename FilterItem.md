@@ -25,3 +25,6 @@ When not supplied, default value is false.
 ## [Criterion](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/FilterCriterion)
 
 Filter criterion by which parameter will be checked against the value of the property.
+
+### Use case
+Supposing you want to filter a query by 
