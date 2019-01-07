@@ -1,4 +1,3 @@
-# FilterCriterion
 Criterion to be used when applying a filter. There are several predefined types.
 
 ## Equal
