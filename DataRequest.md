@@ -7,10 +7,10 @@ An array of FilterItem objects. They define by which fields the data consumer wa
 
 Using More than one filter will require one FilterOperator to each new FilterItem added, so we can know how the data consumer wants its filters to be combined.
 
-Note that Filters are ignored if Expressions if one or more Expressions are present.
+_Note: Filters are ignored if one or more Expressions are present._
 
 ### [Expressions](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/FilterExpression)
-An array of Expression objects. Each Expression has its own array of FilterItems and FilterOperators. You can think about the expression as a parenthesis surrounding FilterItems in order to grouping them. The FilterOperators in Expression help to bind the FilterItems together.
+A collection of Expression objects.
 
 ### [Operators](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/FilterOperator)
 Operators are used to:
@@ -18,7 +18,7 @@ Operators are used to:
 * Binding Filters, if there are more than one of them.
 
 ### Ordering
-An array of OrderingItem objects. Each one translates to the query which field the data consumer wants to sort the data by, and in what direction (ascending/descending).
+A collection of OrderingItem objects. Each one translates to the query which field the data consumer wants to sort the data by, and in what direction (ascending/descending).
 
 ### Select
 An array of strings, indicating to query what fields the data consumer wants in return.
