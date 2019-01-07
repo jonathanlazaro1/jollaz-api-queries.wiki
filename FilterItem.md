@@ -1,4 +1,3 @@
-# FilterItem
 This class represents the filter item to be applied in a query. Each FilterItem "says" that you want to filter some property in a class checking if any property values match with a criterion using some criteria.
 
 Here's the properties it has:
@@ -23,6 +22,6 @@ _e.g. A filter Name Equals "John", with the Not property = true, will check for 
 
 When not supplied, default value is false.
 
-## Criterion
+## [Criterion](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/FilterCriterion)
 
 Filter criterion by which parameter will be checked against the value of the property.
