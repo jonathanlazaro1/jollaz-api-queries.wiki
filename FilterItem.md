@@ -24,7 +24,7 @@ When not supplied, default value is false.
 
 ### [Criterion](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/FilterCriterion)
 
-Filter criterion by which parameter will be checked against the value of the property.
+Filter criterion by which parameter will be checked against the value of the property. At this moment, it can be null if you want to perform a "collection count equals" filtering (this probably will change soon).
 
 ## Use case
 Supposing you want to filter a [person](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/The-Person-class) query by any items where the property "Name" contains the word "john". This is how you will create an FilterItem object representing this filter:
