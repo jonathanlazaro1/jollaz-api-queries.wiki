@@ -4,8 +4,8 @@ This class represents the filter item to be applied in a query. Each FilterItem 
 
 ### Name
 The property name where the filter will be applied.
-* You can access nested properties by using dot (.) (e.g. Address.StreetName).
-* You cannot access nested properties in collections (e.g. Addresses.StreetName).
+* You can access nested properties by using dot (.) (e.g. ContactInfo.Email).
+* You cannot access nested properties in collections (e.g. Addresses.AddressLine1).
 
 ### Parameter
 Filtering parameter. This is what you check your property's values against. Must be from a primitive data type that can be safely casted to the property type.
