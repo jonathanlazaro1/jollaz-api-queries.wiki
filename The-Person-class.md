@@ -1,4 +1,4 @@
-In order to exemplify what JollazApiQueries can do, you see a class named Person being cited along this wiki. This is the properties it has:
+In order to exemplify what JollazApiQueries can do, you'll see a class named Person being cited along this wiki. This is the properties it has:
 
     `
     public enum Gender
