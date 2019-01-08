@@ -3,17 +3,17 @@ The DataRequest object is the object coming from the outside world to ask for yo
 ## Properties
 
 ### [[Filters|FilterItem]]
-An array of FilterItem objects. They define by which fields the data consumer wants to filter, using what parameter and criteria. 
+A collection of FilterItem objects. They define by which fields the data consumer wants to filter, using what parameter and criteria. 
 
 Using More than one filter will require one FilterOperator to each new FilterItem added, so we can know how the data consumer wants its filters to be combined.
 
 _Note: Filters are ignored if one or more Expressions are present._
 
 ### [[Expressions|FilterExpression]]
-A collection of Expression objects. Using more than one expression will require one FilterOperator to each new FilterExpression added, so we can know how the data consumer wants its expressions to be combined.
+A collection of FilterExpression objects. Using more than one expression will require one FilterOperator to each new FilterExpression added, so we can know how the data consumer wants its expressions to be combined.
 
 ### [[Operators|FilterOperator]]
-Operators are used to:
+A collection of FilterOperator objects. Operators are used to:
 * Binding Expressions, if there are more than one of them, or
 * Binding Filters, if there are more than one of them.
 
@@ -44,7 +44,7 @@ SelectByDataRequest, in contrast, returns a dynamic IQueryable object, so it's n
 Also, you can automate the query processing using this two methods:
 * [[Proccess|The-Proccess-method]]
 
-This method will return a [[DataResult|DataResult]] object with an IQueryable object with the same type as the current IQueryable one.
+This method will return a [[DataResult|DataResult]] object with an IQueryable collection, its type being the same as the current IQueryable one.
 * [[ProccessAndSelect|The-ProccessAndSelect-method]]
 
 This method will return a [[DataResult|DataResult]] object with a dynamic IQueryable collection.
