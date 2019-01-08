@@ -3,7 +3,7 @@
 
 [The person class](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/The-Person-class)
 
-# Filtering classes
+## Filtering classes
 [FilterOperator](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/FilterOperator)
 
 [FilterCriterion](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/FilterCriterion)
@@ -12,7 +12,7 @@
 
 [FilterExpression](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/FilterExpression)
 
-# Ordering classes
+## Ordering classes
 [OrderingItem](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/OrderingItem)
 
 # Requesting data
