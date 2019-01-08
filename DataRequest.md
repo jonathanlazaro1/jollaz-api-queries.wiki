@@ -10,7 +10,7 @@ Using More than one filter will require one FilterOperator to each new FilterIte
 _Note: Filters are ignored if one or more Expressions are present._
 
 ### [Expressions](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/FilterExpression)
-A collection of Expression objects.
+A collection of Expression objects. Using more than one expression will require one FilterOperator to each new FilterExpression added, so we can know how the data consumer wants its expressions to be combined.
 
 ### [Operators](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/FilterOperator)
 Operators are used to:
