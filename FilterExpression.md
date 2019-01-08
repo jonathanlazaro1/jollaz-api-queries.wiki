@@ -2,10 +2,10 @@ This class represents an expression, which is defined by a number of filters and
 
 ## Properties
 
-### [Filters](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/FilterItem)
+### [[Filters|FilterItem]]
 Collection of expression's filters.
 
-### [Operators](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/FilterOperator)
+### [[Operators|FilterOperator]]
 Collection of expression's operators. They are used to merge Expression's filters.
 
-The Expression's operators are to a different purpose than the ones in [DataRequest](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/DataRequest). Expression's operators are used to define the relation between its filters, while the DataRequest ones are used to define the relation between DataRequest's filters/expressions.
+The Expression's operators are to a different purpose than the ones in [[DataRequest|DataRequest]]. Expression's operators are used to define the relation between its filters, while the DataRequest ones are used to define the relation between DataRequest's filters/expressions.
