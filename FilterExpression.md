@@ -8,7 +8,7 @@ This is not possible to do using filters, since its operators are defined in the
 
 **a  ==  b**  &&  **c  !=  d** || **e  ⊃  f**
 
-That's what a FilterExpression solve. You can think of it as being a set of parenthesis grouping FilterItems. In the case above, you could create a FilterExpression grouping a/b and c/d conditions, and another to e/f.
+That's what a FilterExpression solve. You can think about it as being a set of parenthesis grouping FilterItems. In the case above, you could create a FilterExpression grouping a/b and c/d conditions, and another to e/f.
 
 The operators between filters are defined in the expression itself. The operators to combine the Expressions will be in the [[DataRequest|DataRequest#operators]].
 
