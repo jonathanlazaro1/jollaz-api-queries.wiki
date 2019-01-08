@@ -4,7 +4,7 @@ It returns a new DataResult object, with the paginated query, as described in Da
 
 ## Usage
 `
-    var result = myQuery.Proccess(myDataRequest, filtering: true, sorting: true);
+    var result = myQuery.ProccessAndSelect(myDataRequest, filtering: true, sorting: true);
 `
 
 ## Parameters
@@ -21,4 +21,4 @@ The data request, which contains the [[filters|FilterItem]] or [[expressions|Fil
 Indicates if filtering will be perfomed on query. Defaults to *true*.
 
 ### bool sorting
-Indicates if ordering will be perfomed on query. Defaults to *true*.
+Indicates if sorting will be perfomed on query. Defaults to *true*.
