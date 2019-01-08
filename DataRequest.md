@@ -29,6 +29,22 @@ You can proccess your query using the following methods separately:
 * [[OrderByDataRequest|The-OrderByDataRequest-method]]
 * [[SelectByDataRequest|The-SelectByDataRequest-method]]
 
+The first two methods return an IQueryable object that is from the same type as the current IQueryable one. Since they are all class methods, you can proccess your query in sequence this way:
+
+`
+    myQuery = myQuery.FilterByDataRequest(dataRequest).OrderByDataRequest(dataRequest);
+`
+
+SelectByDataRequest, in contrast, returns a dynamic IQueryable object, so it's not possible to chain it in the sequence above. But it's also a class method, so you can use it this way:
+
+`
+    var dynQuery = myQuery.FilterByDataRequest(dataRequest).OrderByDataRequest(dataRequest).SelectByDataRequest(dataRequest);
+`
+
 Also, you can automate the query processing using this two methods:
 * [[Proccess|The-Proccess-method]]
+
+This method will return a [[DataResult|DataResult]] object with an IQueryable object with the same type as the current IQueryable one.
 * [[ProccessAndSelect|The-ProccessAndSelect-method]]
+
+This method will return a [[DataResult|DataResult]] object with a dynamic IQueryable collection.
