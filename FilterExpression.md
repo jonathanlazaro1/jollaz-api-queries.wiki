@@ -4,7 +4,7 @@ Suppose you have three filters: *a equals b* **and** *c not equals d*, that you 
 
 (**a  ==  b**  &&  **c  !=  d**) || (**e  ⊃  f**)
 
-This is not possible to do using filters, since its operators (that go in DataRequest) define the relation from one to another, like this:
+This is not possible to do using filters, since its operators are defined in the DataRequest, like this:
 
 **a  ==  b**  &&  **c  !=  d** || **e  ⊃  f**
 
