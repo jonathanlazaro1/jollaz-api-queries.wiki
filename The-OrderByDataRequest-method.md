@@ -10,5 +10,7 @@ This class method allows query sorting based on a data request. It returns the q
 ### IQueryable\<T\> query
 The query where the sorting will be applied.
 
+NOTE: *this method is a IQueryable class method; that's why it's ommited in the usage example above.*
+
 ### [[DataRequest|DataRequest]] dataRequest
 The data request, which contains the [[ordering items|OrderingItem]] that will be applied to the query.
