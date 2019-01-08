@@ -24,6 +24,12 @@
 
 [[SelectByDataRequest|The-SelectByDataRequest-method]]
 
+# Getting the results
+
+[[DataResult]]
+
+## From DataRequest to DataResult 
+
 [[Proccess|The-Proccess-method]]
 
 [[ProccessAndSelect|The-ProccessAndSelect-method]]
