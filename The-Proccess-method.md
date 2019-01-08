@@ -15,7 +15,7 @@ The query where the filtering will be applied.
 NOTE: *this method is a IQueryable class method; that's why it's ommited in the usage example above.*
 
 ### [[DataRequest|DataRequest]] dataRequest
-The data request, which contains the [[filters|FilterItem]] or [[expressions|FilterExpression]] that will be applied to the query.
+The data request, which contains the [[filters|FilterItem]] or [[expressions|FilterExpression]] and [[sortings|OrderingItem]] that will be applied to the query.
 
 ### bool filtering
 Indicates if filtering will be perfomed on query. Defaults to *true*.
