@@ -1,4 +1,4 @@
-This class method allows query filtering based on a data request. It returns the query with the filter applied and ready to fetch.
+This class method allows query filtering based on a data request. It returns the query with the same type from original query with the filter applied and ready to fetch.
 
 ## Usage
 `
@@ -7,7 +7,7 @@ This class method allows query filtering based on a data request. It returns the
 
 ## Parameters
 
-### *IQueryable<T>* query
+### IQueryable\<T\> query
 The query where the filtering will be applied.
 
 ### [[DataRequest|DataRequest]] dataRequest
