@@ -17,7 +17,7 @@ Operators are used to:
 * Binding Expressions, if there are more than one of them, or
 * Binding Filters, if there are more than one of them.
 
-### Ordering
+### [Ordering](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/OrderingItem)
 A collection of OrderingItem objects. Each one translates to the query which field the data consumer wants to sort the data by, and in what direction (ascending/descending).
 
 ### Select
