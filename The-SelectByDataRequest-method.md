@@ -10,5 +10,7 @@ This class method allows query sorting based on a data request. Since the select
 ### IQueryable\<T\> query
 The query where the selecting will be applied.
 
+NOTE: *this method is a IQueryable class method; that's why it's ommited in the usage example above.*
+
 ### [[DataRequest|DataRequest]] dataRequest
 The data request, which contains the [[property names|DataRequest#select]] that will be selected to the new query.
