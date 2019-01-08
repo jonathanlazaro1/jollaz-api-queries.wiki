@@ -23,3 +23,7 @@
 [[OrderByDataRequest|The-OrderByDataRequest-method]]
 
 [[SelectByDataRequest|The-SelectByDataRequest-method]]
+
+[[Proccess|The-Proccess-method]]
+
+[[ProccessAndSelect|The-ProccessAndSelect-method]]
