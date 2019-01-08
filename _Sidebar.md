@@ -1,19 +1,25 @@
 # Basics
-[The data flow](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/The-data-flow)
+[[The data flow|The-data-flow]]
 
-[The person class](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/The-Person-class)
+[[The person class|The-Person-class]]
 
 ## Filtering classes
-[FilterOperator](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/FilterOperator)
+[[FilterOperator|FilterOperator]]
 
-[FilterCriterion](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/FilterCriterion)
+[[FilterCriterion|FilterCriterion]]
 
-[FilterItem](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/FilterItem)
+[[FilterItem|FilterItem]]
 
-[FilterExpression](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/FilterExpression)
+[[FilterExpression|FilterExpression]]
 
 ## Ordering classes
-[OrderingItem](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/OrderingItem)
+[[OrderingItem|OrderingItem]]
 
 # Requesting data
-[DataRequest](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/DataRequest)
+[[DataRequest|DataRequest]]
+## Request proccessing
+[[FilterByDataRequest|The-FilterByDataRequest-method]]
+
+[[OrderByDataRequest|The-OrderByDataRequest-method]]
+
+[[SelectByDataRequest|The-SelectByDataRequest-method]]
