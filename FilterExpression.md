@@ -10,7 +10,10 @@ This is not possible to do using filters, since its operators are defined in the
 
 That's what a FilterExpression solve. You can think about it as being a set of parenthesis grouping FilterItems. In the case above, you could create a FilterExpression grouping a/b and c/d conditions, and another to e/f.
 
-The operators between filters are defined in the expression itself. The operators to combine the Expressions will be in the [[DataRequest|DataRequest#operators]].
+Note that:
+* The operator **AND** between filters a/b and c/d would be in the first expression itself.
+* The second expression has just one filter, so it doesn't need any operators.
+* The operator **OR** to combine the two Expressions would be in the [[DataRequest|DataRequest#operators]].
 
 ## Properties
 
