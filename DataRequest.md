@@ -21,7 +21,7 @@ A collection of FilterOperator objects. Operators are used to:
 A collection of OrderingItem objects. Each one translates to the query which field the data consumer wants to sort the data by, and in what direction (ascending/descending).
 
 ### Select
-An array of strings, indicating to query what fields the data consumer wants in return.
+A collection of strings, indicating to query what fields the data consumer wants in return.
 
 ## How to proccess a DataRequest?
 In order to allow you to apply the filter/ordering/sorting your query without depending from a [[DataResult|DataResult]], there are the following three class methods:
