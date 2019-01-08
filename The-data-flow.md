@@ -1,1 +1,1 @@
-Anyone interested to consume data from your endpoint will send a [DataRequest](https://github.com/jonathanlazaro1/jollaz-api-queries/wiki/DataRequest) to you. This DataRequest will be processed, and you can either choose to manipulate the IQueryable resulting object or send back a DataResponse to user.
+Anyone interested to consume data from your endpoint will send a [[DataRequest|DataRequest]] to you. This DataRequest will be processed, and you can either choose to manipulate the IQueryable resulting object or send back a DataResponse to user.
