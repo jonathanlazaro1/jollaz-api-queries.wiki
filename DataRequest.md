@@ -24,7 +24,7 @@ A collection of OrderingItem objects. Each one translates to the query which fie
 An array of strings, indicating to query what fields the data consumer wants in return.
 
 ## How to proccess a DataRequest?
-You can proccess your query using the following methods separately:
+In order to allow you to apply the filter/ordering/sorting your query without depending from a [[DataResult|DataResult]], there are the following three class methods:
 * [[FilterByDataRequest|The-FilterByDataRequest-method]]
 * [[OrderByDataRequest|The-OrderByDataRequest-method]]
 * [[SelectByDataRequest|The-SelectByDataRequest-method]]
