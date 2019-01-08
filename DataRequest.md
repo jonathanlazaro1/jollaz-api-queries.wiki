@@ -22,3 +22,13 @@ A collection of OrderingItem objects. Each one translates to the query which fie
 
 ### Select
 An array of strings, indicating to query what fields the data consumer wants in return.
+
+## How to proccess a DataRequest?
+You can proccess your query using the following methods separately:
+* [[FilterByDataRequest||The-FilterByDataRequest-method]]
+* [[OrderByDataRequest||The-OrderByDataRequest-method]]
+* [[SelectByDataRequest||The-SelectByDataRequest-method]]
+
+Also, you can automate the query processing using this two methods:
+* [[Proccess||The-Proccess-method]]
+* [[ProccessAndSelect||The-ProccessAndSelect-method]]
